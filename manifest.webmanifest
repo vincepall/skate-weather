@@ -1,0 +1,18 @@
+{
+  "name": "Skate Weather",
+  "short_name": "Skate Weather",
+  "description": "Dry-ground skate score (0–100), hourly drying & best window forecast, 7-day outlook, and ranked skate spots.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0e12",
+  "theme_color": "#0c0e12",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
